@@ -1,0 +1,7 @@
+shot_id,in_frame,out_frame,start_s,end_s,on_screen_text
+S01,0,240,0:00,0:10,"¿No sabes por dónde empezar tu día?"
+S02,240,720,0:10,0:30,"1. Vacía tu cabeza: escribe todo lo pendiente"
+S03,720,1440,0:30,1:00,"2. Elige 3 prioridades que hagan valer el día"
+S04,1440,1920,1:00,1:20,"3. Ponles hora y deja un margen libre"
+S05,1920,2400,1:20,1:40,"4. Lo demás, para mañana"
+S06,2400,2880,1:40,2:00,"Hazlo cada mañana una semana. Guárdalo para cuando lo necesites."

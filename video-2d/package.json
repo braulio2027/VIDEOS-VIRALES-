@@ -1,0 +1,6 @@
+{
+  "name": "video-2d",
+  "private": true,
+  "scripts": { "render": "node render.js" },
+  "dependencies": { "playwright": "^1.55.0", "three": "0.170.0" }
+}
